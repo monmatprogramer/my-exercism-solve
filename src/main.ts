@@ -18,8 +18,12 @@ function showId<T extends { id: number }>(item: T) {
 }
 
 function main() {
-  showId({ id: 1, name: "Dara" });
-  showId({ id: 2, price: 100 });
+  const user: Users = {
+    name: "Dara",
+    sayHello() {
+      console.log("Hello!");
+    },
+  };
 }
 
 main();
