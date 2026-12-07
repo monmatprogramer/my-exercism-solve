@@ -1,7 +1,7 @@
 //---------
 // type generic
 //--------
-function getValue(value: string): string {
+function getValue<T>(value: T): T {
   return value;
 }
 function main() {}
