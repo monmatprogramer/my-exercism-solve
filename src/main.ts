@@ -28,6 +28,7 @@ function showNumbers(...args: number[]) {
 
 function main() {
   showNumbers(10);
+  showNumbers(10, 20);
 }
 
 main();
