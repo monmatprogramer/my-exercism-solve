@@ -17,7 +17,7 @@ function showId<T extends { id: number }>(item: T) {
   console.log(item.id);
 }
 function greetUser<T extends { sayHello: () => void }>(user: T) {
-  console.log(user);
+  user.sayHello();
 }
 function main() {
   const user: Users = {
