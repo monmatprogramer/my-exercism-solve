@@ -24,13 +24,7 @@ function add(a: number, b: number) {
 }
 
 function main() {
-  const user: Users = {
-    name: "Dara",
-    sayHello() {
-      console.log("Hello!");
-    },
-  };
-  greetUser(user);
+  add(10, 20);
 }
 
 main();
