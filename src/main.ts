@@ -4,6 +4,8 @@
 function getValue<T>(value: T): T {
   return value;
 }
-function main() {}
+function main() {
+  console.log(getValue(100));
+}
 
 main();
