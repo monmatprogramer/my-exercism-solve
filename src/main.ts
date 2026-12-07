@@ -10,7 +10,12 @@ function getName<T extends { name: string }>(user: T) {
   return user.name;
 }
 function main() {
-  console.log(getValue("hello"));
+  const user = {
+    id: 1,
+    name: "Dara",
+    age: 25,
+  };
+  console.log(getName(user));
 }
 
 main();
