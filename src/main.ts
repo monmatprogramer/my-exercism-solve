@@ -20,14 +20,13 @@ function greetUser<T>(user: T) {
   console.log(user);
 }
 function main() {
-  greetUser({ id: 1 });
   const user: Users = {
     name: "Dara",
     sayHello() {
       console.log("Hello!");
     },
   };
-  user.sayHello();
+  greetUser(user);
 }
 
 main();
