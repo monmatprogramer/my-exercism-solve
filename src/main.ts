@@ -20,7 +20,7 @@ function greetUser<T>(user: T) {
   console.log(user);
 }
 function main() {
-  greet();
+  greetUser();
   const user: Users = {
     name: "Dara",
     sayHello() {
