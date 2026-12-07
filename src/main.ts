@@ -26,6 +26,7 @@ function showNumbers(...args: number[]) {
   console.log(args);
 }
 
+function showValues(...args: any[]) {}
 function main() {
   showNumbers(10);
   showNumbers(10, 20);
