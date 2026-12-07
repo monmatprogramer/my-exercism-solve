@@ -13,12 +13,7 @@ function showId<T extends { id: number }>(item: T) {
   console.log(item.id);
 }
 function main() {
-  const user = {
-    id: 1,
-    name: "Dara",
-    age: 25,
-  };
-  console.log(getName(user));
+  showId({ id: 1, name: "Dara" });
 }
 
 main();
