@@ -1,6 +1,7 @@
 //---------
 // type generic
 //--------
+// T must be compatible with string type
 function getValue<T extends string>(value: T): T {
   return value;
 }
