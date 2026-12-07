@@ -1,4 +1,4 @@
-type User = {
+type Users = {
   name: string;
   sayHello: () => void;
 };
