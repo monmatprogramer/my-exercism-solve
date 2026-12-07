@@ -22,9 +22,12 @@ function greetUser<T extends { sayHello: () => void }>(user: T) {
 function add(a: number, b: number) {
   return a + b;
 }
+function showNumbers(...args: number[]) {
+  console.log(args);
+}
 
 function main() {
-  add(10, 20);
+  showNumbers(10);
 }
 
 main();
