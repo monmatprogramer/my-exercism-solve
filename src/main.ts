@@ -1,3 +1,7 @@
+type User = {
+  name: string;
+  sayHello: () => void;
+};
 //---------
 // type generic
 //--------
@@ -12,10 +16,10 @@ function getName<T extends { name: string }>(user: T) {
 function showId<T extends { id: number }>(item: T) {
   console.log(item.id);
 }
+
 function main() {
   showId({ id: 1, name: "Dara" });
   showId({ id: 2, price: 100 });
-  showId({ name: "Dara" });
 }
 
 main();
