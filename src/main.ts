@@ -1,11 +1,11 @@
 //---------
 // type generic
 //--------
-function getValue<T>(value: T): T {
+function getValue<T extends string>(value: T): T {
   return value;
 }
 function main() {
-  console.log(getValue(true));
+  console.log(getValue("hello"));
 }
 
 main();
