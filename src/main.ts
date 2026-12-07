@@ -9,6 +9,9 @@ function getValue<T extends string>(value: T): T {
 function getName<T extends { name: string }>(user: T) {
   return user.name;
 }
+function showId<T extends { id: number }>(item: T) {
+  console.log(item.id);
+}
 function main() {
   const user = {
     id: 1,
