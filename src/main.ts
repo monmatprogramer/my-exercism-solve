@@ -24,6 +24,7 @@ function main() {
       console.log("Hello!");
     },
   };
+  user.sayHello();
 }
 
 main();
