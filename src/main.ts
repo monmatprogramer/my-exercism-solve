@@ -19,6 +19,10 @@ function showId<T extends { id: number }>(item: T) {
 function greetUser<T extends { sayHello: () => void }>(user: T) {
   user.sayHello();
 }
+function add(a: number, b: number) {
+  return a + b;
+}
+
 function main() {
   const user: Users = {
     name: "Dara",
