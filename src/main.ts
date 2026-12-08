@@ -50,10 +50,12 @@ type TenantUserListFilters = {
   sortBy: "name" | "email" | "role" | "createdAt" | "updatedAt";
   sortOrder: "asc" | "desc";
 };
-
+type Prettify<T> = {
+  [K in keyof T]: T[K];
+} & {};
 function main() {
   const extra: Partial<TenantUserListFilters> = {};
-  type Extra = typeof extra;
+  type Extra = Prettify<typeof extra>;
   console.log(typeof extra);
 }
 
