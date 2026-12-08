@@ -52,6 +52,7 @@ type TenantUserListFilters = {
 };
 function main() {
   const extra: Partial<TenantUserListFilters> = {};
+  console.log(Object.keys(extra));
 }
 
 main();
