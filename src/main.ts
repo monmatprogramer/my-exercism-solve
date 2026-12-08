@@ -40,9 +40,17 @@ function applyTenantUserFilters<T extends { where: (...args: any[]) => T }>(
   query.where("active", true);
   return query;
 }
-function main() {
-  const query = new QueryBuilder();
-  applyTenantUserFilters(query);
-}
+
+type TenantUserListFilters = {
+  limit: number;
+  offset: number;
+  search?: string;
+  role?: "ADMIN" | "TENANT"; // if not both role, it will "all"
+  hasUnit?: boolean;
+  sortBy: "name" | "email" | "role" | "createdAt" | "updatedAt";
+  sortOrder: "asc" | "desc";
+};
+
+function main() {}
 
 main();
