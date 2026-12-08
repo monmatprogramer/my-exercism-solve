@@ -35,7 +35,7 @@ class QueryBuilder {
 }
 const query = new QueryBuilder();
 function main() {
-  console.log(query.where);
+  console.log(query.where("field", "valule"));
 }
 
 main();
