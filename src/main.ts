@@ -33,7 +33,9 @@ class QueryBuilder {
     return this;
   }
 }
-function applyTenantUserFilters<T extends { where: (...args: any[]) => T }>() {}
+function applyTenantUserFilters<T extends { where: (...args: any[]) => T }>(
+  query: T,
+) {}
 const query = new QueryBuilder();
 function main() {
   query.where("name", "Dara").where("age", 25).where("active", true);
