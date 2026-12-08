@@ -34,6 +34,8 @@ class QueryBuilder {
   }
 }
 const query = new QueryBuilder();
-function main() {}
+function main() {
+  console.log(query);
+}
 
 main();
