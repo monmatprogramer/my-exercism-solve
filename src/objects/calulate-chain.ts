@@ -1,5 +1,6 @@
 class Calulator {
-  add(num: number) {
+  add(numAdd: number) {
+    console.log("numAdd: ", numAdd);
     return this;
   }
   substract(num: number) {
