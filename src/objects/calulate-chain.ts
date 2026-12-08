@@ -16,6 +16,6 @@ class Calulator {
 
 const calulator = new Calulator();
 
-const result = calulator.add(10).add(20).substract(5).result();
+const resultnew = calulator.add(10).add(20).substract(5).result();
 
-console.log(result);
+console.log(resultnew);
