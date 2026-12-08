@@ -14,8 +14,8 @@ class Person {
   }
 }
 
-// const query = new QueryBuilder();
-// query.where("name", "Mon Mat").where("age", 23);
+const query = new QueryBuilder();
+query.where("name", "Mon Mat").where("age", 23);
 
-const person = new Person();
-person.sayHello();
+// const person = new Person();
+// person.sayHello();
