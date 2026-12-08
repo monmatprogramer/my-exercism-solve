@@ -1,7 +1,13 @@
 class Calulator {
-  add() {}
-  subtract() {}
-  result() {}
+  add(num: number) {
+    return this;
+  }
+  substract(num: number) {
+    return this;
+  }
+  result() {
+    return;
+  }
 }
 
 const calulator = new Calulator();
