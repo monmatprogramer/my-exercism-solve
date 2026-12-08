@@ -4,3 +4,6 @@ class QueryBuild {
     return this;
   }
 }
+
+const query = new QueryBuilder();
+query.where("name", "Mon Mat").where("age", 23);
