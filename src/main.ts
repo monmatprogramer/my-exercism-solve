@@ -61,7 +61,8 @@ function filters(extra: Partial<TenantUserListFilters>): TenantUserListFilters {
   };
 }
 function main() {
-  filters({ role: "ADMIN", search: "Mon", hasUnit: false });
+  const r = filters({ role: "ADMIN", search: "Mon", hasUnit: false });
+  console.log(r);
 }
 
 main();
