@@ -8,5 +8,14 @@ class QueryBuild {
   }
 }
 
-const query = new QueryBuilder();
-query.where("name", "Mon Mat").where("age", 23);
+class Person {
+  sayHello() {
+    console.log(this);
+  }
+}
+
+// const query = new QueryBuilder();
+// query.where("name", "Mon Mat").where("age", 23);
+
+const person = new Person();
+person.sayHello();
