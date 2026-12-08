@@ -30,10 +30,10 @@ function showValues(...args: any[]) {}
 class QueryBuilder {
   where(field: string, value: any) {
     console.log(field, value);
-    console.log("this:", this);
     return this;
   }
 }
+function applyTenantUserFilters() {}
 const query = new QueryBuilder();
 function main() {
   query.where("name", "Dara").where("age", 25).where("active", true);
