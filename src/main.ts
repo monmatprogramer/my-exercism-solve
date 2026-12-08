@@ -52,8 +52,10 @@ type TenantUserListFilters = {
 };
 function main() {
   const extra: Partial<TenantUserListFilters> = {};
-  extra.limit = 10;
-  extra.role = "ADMIN";
+  extra.limit = 20;
+  extra.search = "Mon";
+  extra.role = "TENANT";
+  extra.sortOrder = "desc";
   console.log(extra);
 }
 
