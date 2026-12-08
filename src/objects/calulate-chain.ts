@@ -5,8 +5,7 @@ class Calulator {
     return this;
   }
   substract(num: number) {
-    console.log("👉 ", this.totalNum);
-    console.log("numSub: ", num);
+    this.totalNum = this.totalNum - num;
     return this;
   }
   result() {
