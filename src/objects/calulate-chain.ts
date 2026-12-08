@@ -10,8 +10,7 @@ class Calulator {
     return this;
   }
   result() {
-    add;
-    return;
+    return this.totalNum;
   }
 }
 
