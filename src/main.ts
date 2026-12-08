@@ -40,6 +40,9 @@ function applyTenantUserFilters<T extends { where: (...args: any[]) => T }>(
   query.where("active", true);
   return query;
 }
-function main() {}
+function main() {
+  const query = new QueryBuilder();
+  applyTenantUserFilters(query);
+}
 
 main();
