@@ -16,6 +16,5 @@ class Person {
 
 const query = new QueryBuilder();
 const result = query.where("name", "Mon Mat");
-
 // const person = new Person();
 // person.sayHello();
