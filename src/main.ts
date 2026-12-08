@@ -51,7 +51,8 @@ type TenantUserListFilters = {
   sortOrder: "asc" | "desc";
 };
 function filters(extra: Partial<TenantUserListFilters>): TenantUserListFilters {
-  console.log(...extra);
+  const result = { ...extra };
+  console.log(result);
   return {
     limit: 20,
     offset: 0,
