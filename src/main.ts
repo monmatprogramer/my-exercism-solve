@@ -42,6 +42,7 @@ function applyTenantUserFilters<T extends { where: (...args: any[]) => T }>(
 }
 function main() {
   const query = new QueryBuilder();
+  console.log(query);
   applyTenantUserFilters(query);
 }
 
