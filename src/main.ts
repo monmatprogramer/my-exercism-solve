@@ -27,6 +27,11 @@ function showNumbers(...args: number[]) {
 }
 
 function showValues(...args: any[]) {}
+class QueryBuilder {
+  where(field: string, value: any) {
+    console.log(field, value);
+  }
+}
 function main() {
   showNumbers(10);
   showNumbers(10, 20);
