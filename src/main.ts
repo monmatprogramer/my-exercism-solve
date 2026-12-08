@@ -35,7 +35,7 @@ class QueryBuilder {
 }
 const query = new QueryBuilder();
 function main() {
-  query.where("field", "valule");
+  query.where("name", "Dara");
 }
 
 main();
