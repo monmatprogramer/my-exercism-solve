@@ -35,7 +35,7 @@ class QueryBuilder {
 }
 const query = new QueryBuilder();
 function main() {
-  query.where("name", "Dara");
+  query.where("name", "Dara").where("age", 25).where("active", true);
 }
 
 main();
