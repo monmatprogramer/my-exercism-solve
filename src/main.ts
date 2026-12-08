@@ -58,6 +58,7 @@ function filters(extra: Partial<TenantUserListFilters>): TenantUserListFilters {
     offset: 0,
     sortBy: "createdAt",
     sortOrder: "asc",
+    ...result,
   };
 }
 function main() {
