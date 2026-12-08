@@ -60,6 +60,8 @@ function filters(extra: Partial<TenantUserListFilters>): TenantUserListFilters {
     sortOrder: "asc",
   };
 }
-function main() {}
+function main() {
+  filters({ role: "ADMIN", search: "Mon", hasUnit: false });
+}
 
 main();
