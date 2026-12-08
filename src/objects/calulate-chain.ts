@@ -1,5 +1,7 @@
 class Calulator {
+  totalNum: number = 0;
   add(numAdd: number) {
+    const temp = numAdd;
     console.log("numAdd: ", numAdd);
     return this;
   }
