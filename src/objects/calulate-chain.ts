@@ -4,6 +4,7 @@ class Calulator {
     return this;
   }
   substract(num: number) {
+    console.log("numSub: ", num);
     return this;
   }
   result() {
