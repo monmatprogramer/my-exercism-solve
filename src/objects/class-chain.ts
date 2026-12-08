@@ -3,6 +3,7 @@ class QueryBuild {
     console.log(field, value);
     // Make chain
     // Multiple request
+    // return current object
     return this;
   }
 }
