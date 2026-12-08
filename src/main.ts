@@ -53,6 +53,7 @@ type TenantUserListFilters = {
 
 function main() {
   const extra: Partial<TenantUserListFilters> = {};
+  type Extra = typeof extra;
   console.log(typeof extra);
 }
 
