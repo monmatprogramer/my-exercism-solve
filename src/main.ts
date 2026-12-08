@@ -50,13 +50,15 @@ type TenantUserListFilters = {
   sortBy: "name" | "email" | "role" | "createdAt" | "updatedAt";
   sortOrder: "asc" | "desc";
 };
-function main() {
-  const extra: Partial<TenantUserListFilters> = {};
-  extra.limit = 20;
-  extra.offset = 1;
-  extra.search = "Mon";
-  extra.hasUnit = false;
-  console.log(extra);
+function filters(extra: Partial<TenantUserListFilters>): TenantUserListFilters {
+  console.log(...extra);
+  return {
+    limit: 20,
+    offset: 0,
+    sortBy: "createdAt",
+    sortOrder: "asc",
+  };
 }
+function main() {}
 
 main();
