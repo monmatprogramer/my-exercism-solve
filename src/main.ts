@@ -33,10 +33,7 @@ class QueryBuilder {
     return this;
   }
 }
-function main() {
-  showNumbers(10);
-  showNumbers(10, 20);
-  showNumbers(10, 20, 30);
-}
+const query = new QueryBuilder();
+function main() {}
 
 main();
