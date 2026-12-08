@@ -36,6 +36,8 @@ class QueryBuilder {
 function applyTenantUserFilters<T extends { where: (...args: any[]) => T }>(
   query: T,
 ): T {
+  query.where("tenantId", 100);
+  query.where("active", true);
   return query;
 }
 const query = new QueryBuilder();
